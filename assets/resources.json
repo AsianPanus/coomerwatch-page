@@ -1,0 +1,3670 @@
+{
+  "bundles": [
+    {
+      "name": "default",
+      "assets": []
+    },
+    {
+      "name": "animations/anim-common",
+      "assets": [
+        {
+          "alias": [
+            "animations/anim-common/sounds/breathing/breathe_idle.mp3",
+            "animations/anim-common/sounds/breathing/breathe_idle",
+            "breathe_idle.mp3",
+            "breathe_idle"
+          ],
+          "src": [
+            "animations/anim-common/sounds/breathing/breathe_idle.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_drop_0.mp3",
+            "animations/anim-common/sounds/cum/cum_drop_0",
+            "cum_drop_0.mp3",
+            "cum_drop_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_drop_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_drop_1.mp3",
+            "animations/anim-common/sounds/cum/cum_drop_1",
+            "cum_drop_1.mp3",
+            "cum_drop_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_drop_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_drop_2.mp3",
+            "animations/anim-common/sounds/cum/cum_drop_2",
+            "cum_drop_2.mp3",
+            "cum_drop_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_drop_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_in_0.mp3",
+            "animations/anim-common/sounds/cum/cum_in_0",
+            "cum_in_0.mp3",
+            "cum_in_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_in_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_in_1.mp3",
+            "animations/anim-common/sounds/cum/cum_in_1",
+            "cum_in_1.mp3",
+            "cum_in_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_in_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/cum/cum_in_2.mp3",
+            "animations/anim-common/sounds/cum/cum_in_2",
+            "cum_in_2.mp3",
+            "cum_in_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/cum/cum_in_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_0.wav",
+            "animations/anim-common/sounds/gags/gag_0",
+            "gag_0.wav",
+            "gag_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_1.wav",
+            "animations/anim-common/sounds/gags/gag_1",
+            "gag_1.wav",
+            "gag_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_2.wav",
+            "animations/anim-common/sounds/gags/gag_2",
+            "gag_2.wav",
+            "gag_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_3.wav",
+            "animations/anim-common/sounds/gags/gag_3",
+            "gag_3.wav",
+            "gag_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_4.wav",
+            "animations/anim-common/sounds/gags/gag_4",
+            "gag_4.wav",
+            "gag_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_5.wav",
+            "animations/anim-common/sounds/gags/gag_5",
+            "gag_5.wav",
+            "gag_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_6.wav",
+            "animations/anim-common/sounds/gags/gag_6",
+            "gag_6.wav",
+            "gag_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_7.wav",
+            "animations/anim-common/sounds/gags/gag_7",
+            "gag_7.wav",
+            "gag_7"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_7.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_8.wav",
+            "animations/anim-common/sounds/gags/gag_8",
+            "gag_8.wav",
+            "gag_8"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_8.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/gags/gag_9.wav",
+            "animations/anim-common/sounds/gags/gag_9",
+            "gag_9.wav",
+            "gag_9"
+          ],
+          "src": [
+            "animations/anim-common/sounds/gags/gag_9.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_0.wav",
+            "animations/anim-common/sounds/kisses/kiss_0",
+            "kiss_0.wav",
+            "kiss_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_1.wav",
+            "animations/anim-common/sounds/kisses/kiss_1",
+            "kiss_1.wav",
+            "kiss_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_2.wav",
+            "animations/anim-common/sounds/kisses/kiss_2",
+            "kiss_2.wav",
+            "kiss_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_3.wav",
+            "animations/anim-common/sounds/kisses/kiss_3",
+            "kiss_3.wav",
+            "kiss_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_4.wav",
+            "animations/anim-common/sounds/kisses/kiss_4",
+            "kiss_4.wav",
+            "kiss_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_5.wav",
+            "animations/anim-common/sounds/kisses/kiss_5",
+            "kiss_5.wav",
+            "kiss_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/kisses/kiss_6.wav",
+            "animations/anim-common/sounds/kisses/kiss_6",
+            "kiss_6.wav",
+            "kiss_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/kisses/kiss_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_0.wav",
+            "animations/anim-common/sounds/licks/lick_0",
+            "lick_0.wav",
+            "lick_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_1.wav",
+            "animations/anim-common/sounds/licks/lick_1",
+            "lick_1.wav",
+            "lick_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_2.wav",
+            "animations/anim-common/sounds/licks/lick_2",
+            "lick_2.wav",
+            "lick_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_3.wav",
+            "animations/anim-common/sounds/licks/lick_3",
+            "lick_3.wav",
+            "lick_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_4.wav",
+            "animations/anim-common/sounds/licks/lick_4",
+            "lick_4.wav",
+            "lick_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_5.wav",
+            "animations/anim-common/sounds/licks/lick_5",
+            "lick_5.wav",
+            "lick_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_6.wav",
+            "animations/anim-common/sounds/licks/lick_6",
+            "lick_6.wav",
+            "lick_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_7.wav",
+            "animations/anim-common/sounds/licks/lick_7",
+            "lick_7.wav",
+            "lick_7"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_7.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/licks/lick_8.wav",
+            "animations/anim-common/sounds/licks/lick_8",
+            "lick_8.wav",
+            "lick_8"
+          ],
+          "src": [
+            "animations/anim-common/sounds/licks/lick_8.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/pullout/sx_p_out_0.wav",
+            "animations/anim-common/sounds/pullout/sx_p_out_0",
+            "sx_p_out_0.wav",
+            "sx_p_out_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/pullout/sx_p_out_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/pullout/sx_p_out_1.wav",
+            "animations/anim-common/sounds/pullout/sx_p_out_1",
+            "sx_p_out_1.wav",
+            "sx_p_out_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/pullout/sx_p_out_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/pullout/sx_p_out_2.wav",
+            "animations/anim-common/sounds/pullout/sx_p_out_2",
+            "sx_p_out_2.wav",
+            "sx_p_out_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/pullout/sx_p_out_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/pullout/sx_p_out_3.wav",
+            "animations/anim-common/sounds/pullout/sx_p_out_3",
+            "sx_p_out_3.wav",
+            "sx_p_out_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/pullout/sx_p_out_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_0.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_0",
+            "sx_p_in_1_0.wav",
+            "sx_p_in_1_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_1.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_1",
+            "sx_p_in_1_1.wav",
+            "sx_p_in_1_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_2.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_2",
+            "sx_p_in_1_2.wav",
+            "sx_p_in_1_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_3.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_3",
+            "sx_p_in_1_3.wav",
+            "sx_p_in_1_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_4.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_4",
+            "sx_p_in_1_4.wav",
+            "sx_p_in_1_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_5.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_5",
+            "sx_p_in_1_5.wav",
+            "sx_p_in_1_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_6.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_6",
+            "sx_p_in_1_6.wav",
+            "sx_p_in_1_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_7.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_7",
+            "sx_p_in_1_7.wav",
+            "sx_p_in_1_7"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_7.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_8.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_8",
+            "sx_p_in_1_8.wav",
+            "sx_p_in_1_8"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_8.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_9.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_1_9",
+            "sx_p_in_1_9.wav",
+            "sx_p_in_1_9"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_1_9.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_0.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_0",
+            "sx_p_in_2_0.wav",
+            "sx_p_in_2_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_1.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_1",
+            "sx_p_in_2_1.wav",
+            "sx_p_in_2_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_2.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_2",
+            "sx_p_in_2_2.wav",
+            "sx_p_in_2_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_3.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_3",
+            "sx_p_in_2_3.wav",
+            "sx_p_in_2_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_4.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_4",
+            "sx_p_in_2_4.wav",
+            "sx_p_in_2_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_5.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_5",
+            "sx_p_in_2_5.wav",
+            "sx_p_in_2_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_6.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_6",
+            "sx_p_in_2_6.wav",
+            "sx_p_in_2_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_7.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_7",
+            "sx_p_in_2_7.wav",
+            "sx_p_in_2_7"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_7.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_8.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_8",
+            "sx_p_in_2_8.wav",
+            "sx_p_in_2_8"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_8.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_9.wav",
+            "animations/anim-common/sounds/slaps/sx_p_in_2_9",
+            "sx_p_in_2_9.wav",
+            "sx_p_in_2_9"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slaps/sx_p_in_2_9.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_0.wav",
+            "animations/anim-common/sounds/slurps/slurp_0",
+            "slurp_0.wav",
+            "slurp_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_1.wav",
+            "animations/anim-common/sounds/slurps/slurp_1",
+            "slurp_1.wav",
+            "slurp_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_2.wav",
+            "animations/anim-common/sounds/slurps/slurp_2",
+            "slurp_2.wav",
+            "slurp_2"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_3.wav",
+            "animations/anim-common/sounds/slurps/slurp_3",
+            "slurp_3.wav",
+            "slurp_3"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_4.wav",
+            "animations/anim-common/sounds/slurps/slurp_4",
+            "slurp_4.wav",
+            "slurp_4"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_5.wav",
+            "animations/anim-common/sounds/slurps/slurp_5",
+            "slurp_5.wav",
+            "slurp_5"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_6.wav",
+            "animations/anim-common/sounds/slurps/slurp_6",
+            "slurp_6.wav",
+            "slurp_6"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_6.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_7.wav",
+            "animations/anim-common/sounds/slurps/slurp_7",
+            "slurp_7.wav",
+            "slurp_7"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_7.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_8.wav",
+            "animations/anim-common/sounds/slurps/slurp_8",
+            "slurp_8.wav",
+            "slurp_8"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_8.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/slurps/slurp_9.wav",
+            "animations/anim-common/sounds/slurps/slurp_9",
+            "slurp_9.wav",
+            "slurp_9"
+          ],
+          "src": [
+            "animations/anim-common/sounds/slurps/slurp_9.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_a_gape.mp3",
+            "animations/anim-common/sounds/sx_a_gape",
+            "sx_a_gape.mp3",
+            "sx_a_gape"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_a_gape.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_a_out.mp3",
+            "animations/anim-common/sounds/sx_a_out",
+            "sx_a_out.mp3",
+            "sx_a_out"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_a_out.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_a_sound.mp3",
+            "animations/anim-common/sounds/sx_a_sound",
+            "sx_a_sound.mp3",
+            "sx_a_sound"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_a_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_p_in.mp3",
+            "animations/anim-common/sounds/sx_p_in",
+            "sx_p_in.mp3",
+            "sx_p_in"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_p_in.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_p_in_fx.mp3",
+            "animations/anim-common/sounds/sx_p_in_fx",
+            "sx_p_in_fx.mp3",
+            "sx_p_in_fx"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_p_in_fx.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_shlop_0.mp3",
+            "animations/anim-common/sounds/sx_shlop_0",
+            "sx_shlop_0.mp3",
+            "sx_shlop_0"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_shlop_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_shlop_1.mp3",
+            "animations/anim-common/sounds/sx_shlop_1",
+            "sx_shlop_1.mp3",
+            "sx_shlop_1"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_shlop_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/anim-common/sounds/sx_v_gape.mp3",
+            "animations/anim-common/sounds/sx_v_gape",
+            "sx_v_gape.mp3",
+            "sx_v_gape"
+          ],
+          "src": [
+            "animations/anim-common/sounds/sx_v_gape.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "animations/dva",
+      "assets": [
+        {
+          "alias": [
+            "animations/dva/dva_fck_background.jpg",
+            "animations/dva/dva_fck_background",
+            "dva_fck_background.jpg",
+            "dva_fck_background"
+          ],
+          "src": [
+            "animations/dva/dva_fck_background@0.5x.jpg",
+            "animations/dva/dva_fck_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/dva_hj_background.jpg",
+            "animations/dva/dva_hj_background",
+            "dva_hj_background.jpg",
+            "dva_hj_background"
+          ],
+          "src": [
+            "animations/dva/dva_hj_background@0.5x.jpg",
+            "animations/dva/dva_hj_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/d_br_idle.mp3",
+            "animations/dva/sounds/d_br_idle",
+            "d_br_idle.mp3",
+            "d_br_idle"
+          ],
+          "src": [
+            "animations/dva/sounds/d_br_idle.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/d_br_stage_0.mp3",
+            "animations/dva/sounds/d_br_stage_0",
+            "d_br_stage_0.mp3",
+            "d_br_stage_0"
+          ],
+          "src": [
+            "animations/dva/sounds/d_br_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/d_br_stage_1.mp3",
+            "animations/dva/sounds/d_br_stage_1",
+            "d_br_stage_1.mp3",
+            "d_br_stage_1"
+          ],
+          "src": [
+            "animations/dva/sounds/d_br_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/d_br_stage_2.mp3",
+            "animations/dva/sounds/d_br_stage_2",
+            "d_br_stage_2.mp3",
+            "d_br_stage_2"
+          ],
+          "src": [
+            "animations/dva/sounds/d_br_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_cum_in.mp3",
+            "animations/dva/sounds/fck/d_a_cum_in",
+            "d_a_cum_in.mp3",
+            "d_a_cum_in"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_cum_in.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_cum_out.mp3",
+            "animations/dva/sounds/fck/d_a_cum_out",
+            "d_a_cum_out.mp3",
+            "d_a_cum_out"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_cum_out.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_moan_0.mp3",
+            "animations/dva/sounds/fck/d_a_moan_0",
+            "d_a_moan_0.mp3",
+            "d_a_moan_0"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_moan_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_moan_1.mp3",
+            "animations/dva/sounds/fck/d_a_moan_1",
+            "d_a_moan_1.mp3",
+            "d_a_moan_1"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_moan_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_moan_2.mp3",
+            "animations/dva/sounds/fck/d_a_moan_2",
+            "d_a_moan_2.mp3",
+            "d_a_moan_2"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_moan_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_stage_0.mp3",
+            "animations/dva/sounds/fck/d_a_stage_0",
+            "d_a_stage_0.mp3",
+            "d_a_stage_0"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_stage_1.mp3",
+            "animations/dva/sounds/fck/d_a_stage_1",
+            "d_a_stage_1.mp3",
+            "d_a_stage_1"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_a_stage_2.mp3",
+            "animations/dva/sounds/fck/d_a_stage_2",
+            "d_a_stage_2.mp3",
+            "d_a_stage_2"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_a_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_moan.mp3",
+            "animations/dva/sounds/fck/d_moan",
+            "d_moan.mp3",
+            "d_moan"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_moan.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_v_cum_in.mp3",
+            "animations/dva/sounds/fck/d_v_cum_in",
+            "d_v_cum_in.mp3",
+            "d_v_cum_in"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_v_cum_in.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_v_cum_out.mp3",
+            "animations/dva/sounds/fck/d_v_cum_out",
+            "d_v_cum_out.mp3",
+            "d_v_cum_out"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_v_cum_out.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_v_stage_0.mp3",
+            "animations/dva/sounds/fck/d_v_stage_0",
+            "d_v_stage_0.mp3",
+            "d_v_stage_0"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_v_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_v_stage_1.mp3",
+            "animations/dva/sounds/fck/d_v_stage_1",
+            "d_v_stage_1.mp3",
+            "d_v_stage_1"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_v_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/fck/d_v_stage_2.mp3",
+            "animations/dva/sounds/fck/d_v_stage_2",
+            "d_v_stage_2.mp3",
+            "d_v_stage_2"
+          ],
+          "src": [
+            "animations/dva/sounds/fck/d_v_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_0.mp3",
+            "animations/dva/sounds/hj/d_hand_0",
+            "d_hand_0.mp3",
+            "d_hand_0"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_1.mp3",
+            "animations/dva/sounds/hj/d_hand_1",
+            "d_hand_1.mp3",
+            "d_hand_1"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_2.mp3",
+            "animations/dva/sounds/hj/d_hand_2",
+            "d_hand_2.mp3",
+            "d_hand_2"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_3.mp3",
+            "animations/dva/sounds/hj/d_hand_3",
+            "d_hand_3.mp3",
+            "d_hand_3"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_4.mp3",
+            "animations/dva/sounds/hj/d_hand_4",
+            "d_hand_4.mp3",
+            "d_hand_4"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_4.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_5.mp3",
+            "animations/dva/sounds/hj/d_hand_5",
+            "d_hand_5.mp3",
+            "d_hand_5"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_5.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_6.mp3",
+            "animations/dva/sounds/hj/d_hand_6",
+            "d_hand_6.mp3",
+            "d_hand_6"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_6.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_7.mp3",
+            "animations/dva/sounds/hj/d_hand_7",
+            "d_hand_7.mp3",
+            "d_hand_7"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_7.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_8.mp3",
+            "animations/dva/sounds/hj/d_hand_8",
+            "d_hand_8.mp3",
+            "d_hand_8"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_8.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/sounds/hj/d_hand_9.mp3",
+            "animations/dva/sounds/hj/d_hand_9",
+            "d_hand_9.mp3",
+            "d_hand_9"
+          ],
+          "src": [
+            "animations/dva/sounds/hj/d_hand_9.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/spine/dva_fck.atlas",
+            "dva_fck.atlas"
+          ],
+          "src": [
+            "animations/dva/spine/dva_fck@0.5x.webp.atlas",
+            "animations/dva/spine/dva_fck@0.5x.png.atlas",
+            "animations/dva/spine/dva_fck.webp.atlas",
+            "animations/dva/spine/dva_fck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/spine/dva_fck.json",
+            "dva_fck.json"
+          ],
+          "src": [
+            "animations/dva/spine/dva_fck.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/spine/dva_hj.atlas",
+            "dva_hj.atlas"
+          ],
+          "src": [
+            "animations/dva/spine/dva_hj@0.5x.webp.atlas",
+            "animations/dva/spine/dva_hj@0.5x.png.atlas",
+            "animations/dva/spine/dva_hj.webp.atlas",
+            "animations/dva/spine/dva_hj.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/dva/spine/dva_hj.json",
+            "dva_hj.json"
+          ],
+          "src": [
+            "animations/dva/spine/dva_hj.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "animations/entrance",
+      "assets": [
+        {
+          "alias": [
+            "animations/entrance/sounds/rocket.mp3",
+            "animations/entrance/sounds/rocket",
+            "rocket.mp3",
+            "rocket"
+          ],
+          "src": [
+            "animations/entrance/sounds/rocket.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/entrance/sounds/soldier_fall.mp3",
+            "animations/entrance/sounds/soldier_fall",
+            "soldier_fall.mp3",
+            "soldier_fall"
+          ],
+          "src": [
+            "animations/entrance/sounds/soldier_fall.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/entrance/spine/base_entrance.atlas",
+            "base_entrance.atlas"
+          ],
+          "src": [
+            "animations/entrance/spine/base_entrance@0.5x.webp.atlas",
+            "animations/entrance/spine/base_entrance@0.5x.png.atlas",
+            "animations/entrance/spine/base_entrance.webp.atlas",
+            "animations/entrance/spine/base_entrance.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/entrance/spine/base_entrance.json",
+            "base_entrance.json"
+          ],
+          "src": [
+            "animations/entrance/spine/base_entrance.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "animations/mercy",
+      "assets": [
+        {
+          "alias": [
+            "animations/mercy/mercy_fck_background.jpg",
+            "animations/mercy/mercy_fck_background",
+            "mercy_fck_background.jpg",
+            "mercy_fck_background"
+          ],
+          "src": [
+            "animations/mercy/mercy_fck_background@0.5x.jpg",
+            "animations/mercy/mercy_fck_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/mercy_sck_background.jpg",
+            "animations/mercy/mercy_sck_background",
+            "mercy_sck_background.jpg",
+            "mercy_sck_background"
+          ],
+          "src": [
+            "animations/mercy/mercy_sck_background@0.5x.jpg",
+            "animations/mercy/mercy_sck_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_idle.mp3",
+            "animations/mercy/sounds/bj_idle",
+            "bj_idle.mp3",
+            "bj_idle"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_idle.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_moans.mp3",
+            "animations/mercy/sounds/bj_moans",
+            "bj_moans.mp3",
+            "bj_moans"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_moans.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_out.wav",
+            "animations/mercy/sounds/bj_out",
+            "bj_out.wav",
+            "bj_out"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_out.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_suck_0.wav",
+            "animations/mercy/sounds/bj_suck_0",
+            "bj_suck_0.wav",
+            "bj_suck_0"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_suck_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_suck_1.wav",
+            "animations/mercy/sounds/bj_suck_1",
+            "bj_suck_1.wav",
+            "bj_suck_1"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_suck_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/bj_suck_2.wav",
+            "animations/mercy/sounds/bj_suck_2",
+            "bj_suck_2.wav",
+            "bj_suck_2"
+          ],
+          "src": [
+            "animations/mercy/sounds/bj_suck_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/breathing/breathe_in_0.mp3",
+            "animations/mercy/sounds/breathing/breathe_in_0",
+            "breathe_in_0.mp3",
+            "breathe_in_0"
+          ],
+          "src": [
+            "animations/mercy/sounds/breathing/breathe_in_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/breathing/breathe_in_1.mp3",
+            "animations/mercy/sounds/breathing/breathe_in_1",
+            "breathe_in_1.mp3",
+            "breathe_in_1"
+          ],
+          "src": [
+            "animations/mercy/sounds/breathing/breathe_in_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/moans/moan_single.mp3",
+            "animations/mercy/sounds/moans/moan_single",
+            "moan_single.mp3",
+            "moan_single"
+          ],
+          "src": [
+            "animations/mercy/sounds/moans/moan_single.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/moans/moans_stage_0.mp3",
+            "animations/mercy/sounds/moans/moans_stage_0",
+            "moans_stage_0.mp3",
+            "moans_stage_0"
+          ],
+          "src": [
+            "animations/mercy/sounds/moans/moans_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/moans/moans_stage_1.mp3",
+            "animations/mercy/sounds/moans/moans_stage_1",
+            "moans_stage_1.mp3",
+            "moans_stage_1"
+          ],
+          "src": [
+            "animations/mercy/sounds/moans/moans_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/moans/moans_stage_2.mp3",
+            "animations/mercy/sounds/moans/moans_stage_2",
+            "moans_stage_2.mp3",
+            "moans_stage_2"
+          ],
+          "src": [
+            "animations/mercy/sounds/moans/moans_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/moans/soft_moan_single.mp3",
+            "animations/mercy/sounds/moans/soft_moan_single",
+            "soft_moan_single.mp3",
+            "soft_moan_single"
+          ],
+          "src": [
+            "animations/mercy/sounds/moans/soft_moan_single.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/swallow/swallow_0.wav",
+            "animations/mercy/sounds/swallow/swallow_0",
+            "swallow_0.wav",
+            "swallow_0"
+          ],
+          "src": [
+            "animations/mercy/sounds/swallow/swallow_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/swallow/swallow_1.wav",
+            "animations/mercy/sounds/swallow/swallow_1",
+            "swallow_1.wav",
+            "swallow_1"
+          ],
+          "src": [
+            "animations/mercy/sounds/swallow/swallow_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/sx_step_0.mp3",
+            "animations/mercy/sounds/sx_step_0",
+            "sx_step_0.mp3",
+            "sx_step_0"
+          ],
+          "src": [
+            "animations/mercy/sounds/sx_step_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/sounds/sx_step_1.mp3",
+            "animations/mercy/sounds/sx_step_1",
+            "sx_step_1.mp3",
+            "sx_step_1"
+          ],
+          "src": [
+            "animations/mercy/sounds/sx_step_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/spine/mercy_fck.atlas",
+            "mercy_fck.atlas"
+          ],
+          "src": [
+            "animations/mercy/spine/mercy_fck@0.5x.webp.atlas",
+            "animations/mercy/spine/mercy_fck@0.5x.png.atlas",
+            "animations/mercy/spine/mercy_fck.webp.atlas",
+            "animations/mercy/spine/mercy_fck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/spine/mercy_fck.json",
+            "mercy_fck.json"
+          ],
+          "src": [
+            "animations/mercy/spine/mercy_fck.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/spine/mercy_sck.atlas",
+            "mercy_sck.atlas"
+          ],
+          "src": [
+            "animations/mercy/spine/mercy_sck@0.5x.webp.atlas",
+            "animations/mercy/spine/mercy_sck@0.5x.png.atlas",
+            "animations/mercy/spine/mercy_sck.webp.atlas",
+            "animations/mercy/spine/mercy_sck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/mercy/spine/mercy_sck.json",
+            "mercy_sck.json"
+          ],
+          "src": [
+            "animations/mercy/spine/mercy_sck.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "animations/tracer",
+      "assets": [
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_feet_touch.mp3",
+            "animations/tracer/sounds/fj_feet_touch",
+            "fj_feet_touch.mp3",
+            "fj_feet_touch"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_feet_touch.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_giggle.mp3",
+            "animations/tracer/sounds/fj_giggle",
+            "fj_giggle.mp3",
+            "fj_giggle"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_giggle.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_in_0.mp3",
+            "animations/tracer/sounds/fj_rub_in_0",
+            "fj_rub_in_0.mp3",
+            "fj_rub_in_0"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_in_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_in_1.mp3",
+            "animations/tracer/sounds/fj_rub_in_1",
+            "fj_rub_in_1.mp3",
+            "fj_rub_in_1"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_in_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_in_2.mp3",
+            "animations/tracer/sounds/fj_rub_in_2",
+            "fj_rub_in_2.mp3",
+            "fj_rub_in_2"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_in_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_out_0.mp3",
+            "animations/tracer/sounds/fj_rub_out_0",
+            "fj_rub_out_0.mp3",
+            "fj_rub_out_0"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_out_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_out_1.mp3",
+            "animations/tracer/sounds/fj_rub_out_1",
+            "fj_rub_out_1.mp3",
+            "fj_rub_out_1"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_out_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/fj_rub_out_2.mp3",
+            "animations/tracer/sounds/fj_rub_out_2",
+            "fj_rub_out_2.mp3",
+            "fj_rub_out_2"
+          ],
+          "src": [
+            "animations/tracer/sounds/fj_rub_out_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_cum_a.mp3",
+            "animations/tracer/sounds/moans/tracer_a_cum_a",
+            "tracer_a_cum_a.mp3",
+            "tracer_a_cum_a"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_cum_a.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_cum_v.mp3",
+            "animations/tracer/sounds/moans/tracer_a_cum_v",
+            "tracer_a_cum_v.mp3",
+            "tracer_a_cum_v"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_cum_v.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_insert.mp3",
+            "animations/tracer/sounds/moans/tracer_a_insert",
+            "tracer_a_insert.mp3",
+            "tracer_a_insert"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_insert.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_stage_0.mp3",
+            "animations/tracer/sounds/moans/tracer_a_stage_0",
+            "tracer_a_stage_0.mp3",
+            "tracer_a_stage_0"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_stage_1.mp3",
+            "animations/tracer/sounds/moans/tracer_a_stage_1",
+            "tracer_a_stage_1.mp3",
+            "tracer_a_stage_1"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_a_stage_2.mp3",
+            "animations/tracer/sounds/moans/tracer_a_stage_2",
+            "tracer_a_stage_2.mp3",
+            "tracer_a_stage_2"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_a_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_cum_a.mp3",
+            "animations/tracer/sounds/moans/tracer_v_cum_a",
+            "tracer_v_cum_a.mp3",
+            "tracer_v_cum_a"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_cum_a.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_cum_v.mp3",
+            "animations/tracer/sounds/moans/tracer_v_cum_v",
+            "tracer_v_cum_v.mp3",
+            "tracer_v_cum_v"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_cum_v.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_insert.mp3",
+            "animations/tracer/sounds/moans/tracer_v_insert",
+            "tracer_v_insert.mp3",
+            "tracer_v_insert"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_insert.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_stage_0.mp3",
+            "animations/tracer/sounds/moans/tracer_v_stage_0",
+            "tracer_v_stage_0.mp3",
+            "tracer_v_stage_0"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_stage_1.mp3",
+            "animations/tracer/sounds/moans/tracer_v_stage_1",
+            "tracer_v_stage_1.mp3",
+            "tracer_v_stage_1"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/moans/tracer_v_stage_2.mp3",
+            "animations/tracer/sounds/moans/tracer_v_stage_2",
+            "tracer_v_stage_2.mp3",
+            "tracer_v_stage_2"
+          ],
+          "src": [
+            "animations/tracer/sounds/moans/tracer_v_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/tracer_breathing_idle.mp3",
+            "animations/tracer/sounds/tracer_breathing_idle",
+            "tracer_breathing_idle.mp3",
+            "tracer_breathing_idle"
+          ],
+          "src": [
+            "animations/tracer/sounds/tracer_breathing_idle.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/tracer_breathing_stage_0.mp3",
+            "animations/tracer/sounds/tracer_breathing_stage_0",
+            "tracer_breathing_stage_0.mp3",
+            "tracer_breathing_stage_0"
+          ],
+          "src": [
+            "animations/tracer/sounds/tracer_breathing_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/tracer_breathing_stage_1.mp3",
+            "animations/tracer/sounds/tracer_breathing_stage_1",
+            "tracer_breathing_stage_1.mp3",
+            "tracer_breathing_stage_1"
+          ],
+          "src": [
+            "animations/tracer/sounds/tracer_breathing_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/tracer_breathing_stage_2.mp3",
+            "animations/tracer/sounds/tracer_breathing_stage_2",
+            "tracer_breathing_stage_2.mp3",
+            "tracer_breathing_stage_2"
+          ],
+          "src": [
+            "animations/tracer/sounds/tracer_breathing_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/sounds/tracer_breathing_stage_3.mp3",
+            "animations/tracer/sounds/tracer_breathing_stage_3",
+            "tracer_breathing_stage_3.mp3",
+            "tracer_breathing_stage_3"
+          ],
+          "src": [
+            "animations/tracer/sounds/tracer_breathing_stage_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/spine/tracer_fck.atlas",
+            "tracer_fck.atlas"
+          ],
+          "src": [
+            "animations/tracer/spine/tracer_fck@0.5x.webp.atlas",
+            "animations/tracer/spine/tracer_fck@0.5x.png.atlas",
+            "animations/tracer/spine/tracer_fck.webp.atlas",
+            "animations/tracer/spine/tracer_fck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/spine/tracer_fck.json",
+            "tracer_fck.json"
+          ],
+          "src": [
+            "animations/tracer/spine/tracer_fck.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/spine/tracer_fj.atlas",
+            "tracer_fj.atlas"
+          ],
+          "src": [
+            "animations/tracer/spine/tracer_fj@0.5x.webp.atlas",
+            "animations/tracer/spine/tracer_fj@0.5x.png.atlas",
+            "animations/tracer/spine/tracer_fj.webp.atlas",
+            "animations/tracer/spine/tracer_fj.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/spine/tracer_fj.json",
+            "tracer_fj.json"
+          ],
+          "src": [
+            "animations/tracer/spine/tracer_fj.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/tracer_fck_background.jpg",
+            "animations/tracer/tracer_fck_background",
+            "tracer_fck_background.jpg",
+            "tracer_fck_background"
+          ],
+          "src": [
+            "animations/tracer/tracer_fck_background@0.5x.jpg",
+            "animations/tracer/tracer_fck_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/tracer/tracer_fj_background.jpg",
+            "animations/tracer/tracer_fj_background",
+            "tracer_fj_background.jpg",
+            "tracer_fj_background"
+          ],
+          "src": [
+            "animations/tracer/tracer_fj_background@0.5x.jpg",
+            "animations/tracer/tracer_fj_background.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "animations/widow",
+      "assets": [
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_brathing_action_1.mp3",
+            "animations/widow/sounds/bj/w_brathing_action_1",
+            "w_brathing_action_1.mp3",
+            "w_brathing_action_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_brathing_action_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_brathing_action_2.mp3",
+            "animations/widow/sounds/bj/w_brathing_action_2",
+            "w_brathing_action_2.mp3",
+            "w_brathing_action_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_brathing_action_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_cum.mp3",
+            "animations/widow/sounds/bj/w_cum",
+            "w_cum.mp3",
+            "w_cum"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_cum.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_gasp.mp3",
+            "animations/widow/sounds/bj/w_gasp",
+            "w_gasp.mp3",
+            "w_gasp"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_gasp.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_gulp.mp3",
+            "animations/widow/sounds/bj/w_gulp",
+            "w_gulp.mp3",
+            "w_gulp"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_gulp.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_moans_sck_0.mp3",
+            "animations/widow/sounds/bj/w_moans_sck_0",
+            "w_moans_sck_0.mp3",
+            "w_moans_sck_0"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_moans_sck_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_moans_sck_1.mp3",
+            "animations/widow/sounds/bj/w_moans_sck_1",
+            "w_moans_sck_1.mp3",
+            "w_moans_sck_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_moans_sck_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_moans_sck_2.mp3",
+            "animations/widow/sounds/bj/w_moans_sck_2",
+            "w_moans_sck_2.mp3",
+            "w_moans_sck_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_moans_sck_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_open_mouth.mp3",
+            "animations/widow/sounds/bj/w_open_mouth",
+            "w_open_mouth.mp3",
+            "w_open_mouth"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_open_mouth.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_rub_0.wav",
+            "animations/widow/sounds/bj/w_rub_0",
+            "w_rub_0.wav",
+            "w_rub_0"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_rub_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_rub_1.wav",
+            "animations/widow/sounds/bj/w_rub_1",
+            "w_rub_1.wav",
+            "w_rub_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_rub_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_rub_2.wav",
+            "animations/widow/sounds/bj/w_rub_2",
+            "w_rub_2.wav",
+            "w_rub_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_rub_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_rub_3.wav",
+            "animations/widow/sounds/bj/w_rub_3",
+            "w_rub_3.wav",
+            "w_rub_3"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_rub_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_rub_4.wav",
+            "animations/widow/sounds/bj/w_rub_4",
+            "w_rub_4.wav",
+            "w_rub_4"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_rub_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_0.wav",
+            "animations/widow/sounds/bj/w_sck_1_0",
+            "w_sck_1_0.wav",
+            "w_sck_1_0"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_1.wav",
+            "animations/widow/sounds/bj/w_sck_1_1",
+            "w_sck_1_1.wav",
+            "w_sck_1_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_2.wav",
+            "animations/widow/sounds/bj/w_sck_1_2",
+            "w_sck_1_2.wav",
+            "w_sck_1_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_3.wav",
+            "animations/widow/sounds/bj/w_sck_1_3",
+            "w_sck_1_3.wav",
+            "w_sck_1_3"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_4.wav",
+            "animations/widow/sounds/bj/w_sck_1_4",
+            "w_sck_1_4.wav",
+            "w_sck_1_4"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_1_5.wav",
+            "animations/widow/sounds/bj/w_sck_1_5",
+            "w_sck_1_5.wav",
+            "w_sck_1_5"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_1_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_0.wav",
+            "animations/widow/sounds/bj/w_sck_2_0",
+            "w_sck_2_0.wav",
+            "w_sck_2_0"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_1.wav",
+            "animations/widow/sounds/bj/w_sck_2_1",
+            "w_sck_2_1.wav",
+            "w_sck_2_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_2.wav",
+            "animations/widow/sounds/bj/w_sck_2_2",
+            "w_sck_2_2.wav",
+            "w_sck_2_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_3.wav",
+            "animations/widow/sounds/bj/w_sck_2_3",
+            "w_sck_2_3.wav",
+            "w_sck_2_3"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_4.wav",
+            "animations/widow/sounds/bj/w_sck_2_4",
+            "w_sck_2_4.wav",
+            "w_sck_2_4"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_2_5.wav",
+            "animations/widow/sounds/bj/w_sck_2_5",
+            "w_sck_2_5.wav",
+            "w_sck_2_5"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_2_5.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_out_0.wav",
+            "animations/widow/sounds/bj/w_sck_out_0",
+            "w_sck_out_0.wav",
+            "w_sck_out_0"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_out_0.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_out_1.wav",
+            "animations/widow/sounds/bj/w_sck_out_1",
+            "w_sck_out_1.wav",
+            "w_sck_out_1"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_out_1.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_out_2.wav",
+            "animations/widow/sounds/bj/w_sck_out_2",
+            "w_sck_out_2.wav",
+            "w_sck_out_2"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_out_2.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_out_3.wav",
+            "animations/widow/sounds/bj/w_sck_out_3",
+            "w_sck_out_3.wav",
+            "w_sck_out_3"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_out_3.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_sck_out_4.wav",
+            "animations/widow/sounds/bj/w_sck_out_4",
+            "w_sck_out_4.wav",
+            "w_sck_out_4"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_sck_out_4.wav"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_slap.mp3",
+            "animations/widow/sounds/bj/w_slap",
+            "w_slap.mp3",
+            "w_slap"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_slap.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/bj/w_swallow.mp3",
+            "animations/widow/sounds/bj/w_swallow",
+            "w_swallow.mp3",
+            "w_swallow"
+          ],
+          "src": [
+            "animations/widow/sounds/bj/w_swallow.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_a_cum_in.mp3",
+            "animations/widow/sounds/fck/w_a_cum_in",
+            "w_a_cum_in.mp3",
+            "w_a_cum_in"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_a_cum_in.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_a_cum_out.mp3",
+            "animations/widow/sounds/fck/w_a_cum_out",
+            "w_a_cum_out.mp3",
+            "w_a_cum_out"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_a_cum_out.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_moans_stage_0.mp3",
+            "animations/widow/sounds/fck/w_moans_stage_0",
+            "w_moans_stage_0.mp3",
+            "w_moans_stage_0"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_moans_stage_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_moans_stage_1.mp3",
+            "animations/widow/sounds/fck/w_moans_stage_1",
+            "w_moans_stage_1.mp3",
+            "w_moans_stage_1"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_moans_stage_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_moans_stage_2.mp3",
+            "animations/widow/sounds/fck/w_moans_stage_2",
+            "w_moans_stage_2.mp3",
+            "w_moans_stage_2"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_moans_stage_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_v_cum_in.mp3",
+            "animations/widow/sounds/fck/w_v_cum_in",
+            "w_v_cum_in.mp3",
+            "w_v_cum_in"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_v_cum_in.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/w_v_cum_out.mp3",
+            "animations/widow/sounds/fck/w_v_cum_out",
+            "w_v_cum_out.mp3",
+            "w_v_cum_out"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/w_v_cum_out.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/widow_a_insert.mp3",
+            "animations/widow/sounds/fck/widow_a_insert",
+            "widow_a_insert.mp3",
+            "widow_a_insert"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/widow_a_insert.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/fck/widow_v_insert.mp3",
+            "animations/widow/sounds/fck/widow_v_insert",
+            "widow_v_insert.mp3",
+            "widow_v_insert"
+          ],
+          "src": [
+            "animations/widow/sounds/fck/widow_v_insert.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/w_breathing.mp3",
+            "animations/widow/sounds/w_breathing",
+            "w_breathing.mp3",
+            "w_breathing"
+          ],
+          "src": [
+            "animations/widow/sounds/w_breathing.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/w_breathing_cum.mp3",
+            "animations/widow/sounds/w_breathing_cum",
+            "w_breathing_cum.mp3",
+            "w_breathing_cum"
+          ],
+          "src": [
+            "animations/widow/sounds/w_breathing_cum.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/sounds/w_slaps.mp3",
+            "animations/widow/sounds/w_slaps",
+            "w_slaps.mp3",
+            "w_slaps"
+          ],
+          "src": [
+            "animations/widow/sounds/w_slaps.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/spine/widow_fck.atlas",
+            "widow_fck.atlas"
+          ],
+          "src": [
+            "animations/widow/spine/widow_fck@0.5x.webp.atlas",
+            "animations/widow/spine/widow_fck@0.5x.png.atlas",
+            "animations/widow/spine/widow_fck.webp.atlas",
+            "animations/widow/spine/widow_fck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/spine/widow_fck.json",
+            "widow_fck.json"
+          ],
+          "src": [
+            "animations/widow/spine/widow_fck.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/spine/widow_sck.atlas",
+            "widow_sck.atlas"
+          ],
+          "src": [
+            "animations/widow/spine/widow_sck@0.5x.webp.atlas",
+            "animations/widow/spine/widow_sck@0.5x.png.atlas",
+            "animations/widow/spine/widow_sck.webp.atlas",
+            "animations/widow/spine/widow_sck.png.atlas"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/spine/widow_sck.json",
+            "widow_sck.json"
+          ],
+          "src": [
+            "animations/widow/spine/widow_sck.json"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/widow_fck_background.jpg",
+            "animations/widow/widow_fck_background",
+            "widow_fck_background.jpg",
+            "widow_fck_background"
+          ],
+          "src": [
+            "animations/widow/widow_fck_background@0.5x.jpg",
+            "animations/widow/widow_fck_background.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "animations/widow/widow_sck_background.jpg",
+            "animations/widow/widow_sck_background",
+            "widow_sck_background.jpg",
+            "widow_sck_background"
+          ],
+          "src": [
+            "animations/widow/widow_sck_background@0.5x.jpg",
+            "animations/widow/widow_sck_background.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "common",
+      "assets": [
+        {
+          "alias": [
+            "common/atlas"
+          ],
+          "src": [
+            "common/atlas@0.5x.webp.json",
+            "common/atlas@0.5x.png.json",
+            "common/atlas.webp.json",
+            "common/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "common/fonts/Overwatch.ttf",
+            "common/fonts/Overwatch"
+          ],
+          "src": [
+            "common/fonts/Overwatch.ttf"
+          ]
+        },
+        {
+          "alias": [
+            "common/fonts/Roboto.ttf",
+            "common/fonts/Roboto",
+            "Roboto.ttf",
+            "Roboto"
+          ],
+          "src": [
+            "common/fonts/Roboto.ttf"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/background_music.mp3",
+            "common/sounds/background_music",
+            "background_music.mp3",
+            "background_music"
+          ],
+          "src": [
+            "common/sounds/background_music.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/background_music_copyrighted.mp3",
+            "common/sounds/background_music_copyrighted",
+            "background_music_copyrighted.mp3",
+            "background_music_copyrighted"
+          ],
+          "src": [
+            "common/sounds/background_music_copyrighted.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/background_music_old.mp3",
+            "common/sounds/background_music_old",
+            "background_music_old.mp3",
+            "background_music_old"
+          ],
+          "src": [
+            "common/sounds/background_music_old.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/bloop_0.mp3",
+            "common/sounds/bloop_0",
+            "bloop_0.mp3",
+            "bloop_0"
+          ],
+          "src": [
+            "common/sounds/bloop_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/bloop_1.mp3",
+            "common/sounds/bloop_1",
+            "bloop_1.mp3",
+            "bloop_1"
+          ],
+          "src": [
+            "common/sounds/bloop_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/bloop_2.mp3",
+            "common/sounds/bloop_2",
+            "bloop_2.mp3",
+            "bloop_2"
+          ],
+          "src": [
+            "common/sounds/bloop_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/bloop_3.mp3",
+            "common/sounds/bloop_3",
+            "bloop_3.mp3",
+            "bloop_3"
+          ],
+          "src": [
+            "common/sounds/bloop_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/camera_beep.mp3",
+            "common/sounds/camera_beep",
+            "camera_beep.mp3",
+            "camera_beep"
+          ],
+          "src": [
+            "common/sounds/camera_beep.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/camera_focus.mp3",
+            "common/sounds/camera_focus",
+            "camera_focus.mp3",
+            "camera_focus"
+          ],
+          "src": [
+            "common/sounds/camera_focus.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/camera_shutter.mp3",
+            "common/sounds/camera_shutter",
+            "camera_shutter.mp3",
+            "camera_shutter"
+          ],
+          "src": [
+            "common/sounds/camera_shutter.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/chat_sound.mp3",
+            "common/sounds/chat_sound",
+            "chat_sound.mp3",
+            "chat_sound"
+          ],
+          "src": [
+            "common/sounds/chat_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_0.mp3",
+            "common/sounds/footsteps_0",
+            "footsteps_0.mp3",
+            "footsteps_0"
+          ],
+          "src": [
+            "common/sounds/footsteps_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_1.mp3",
+            "common/sounds/footsteps_1",
+            "footsteps_1.mp3",
+            "footsteps_1"
+          ],
+          "src": [
+            "common/sounds/footsteps_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_2.mp3",
+            "common/sounds/footsteps_2",
+            "footsteps_2.mp3",
+            "footsteps_2"
+          ],
+          "src": [
+            "common/sounds/footsteps_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_3.mp3",
+            "common/sounds/footsteps_3",
+            "footsteps_3.mp3",
+            "footsteps_3"
+          ],
+          "src": [
+            "common/sounds/footsteps_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_4.mp3",
+            "common/sounds/footsteps_4",
+            "footsteps_4.mp3",
+            "footsteps_4"
+          ],
+          "src": [
+            "common/sounds/footsteps_4.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_5.mp3",
+            "common/sounds/footsteps_5",
+            "footsteps_5.mp3",
+            "footsteps_5"
+          ],
+          "src": [
+            "common/sounds/footsteps_5.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_6.mp3",
+            "common/sounds/footsteps_6",
+            "footsteps_6.mp3",
+            "footsteps_6"
+          ],
+          "src": [
+            "common/sounds/footsteps_6.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/footsteps_7.mp3",
+            "common/sounds/footsteps_7",
+            "footsteps_7.mp3",
+            "footsteps_7"
+          ],
+          "src": [
+            "common/sounds/footsteps_7.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/item_add_sound.mp3",
+            "common/sounds/item_add_sound",
+            "item_add_sound.mp3",
+            "item_add_sound"
+          ],
+          "src": [
+            "common/sounds/item_add_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/item_remove_sound.mp3",
+            "common/sounds/item_remove_sound",
+            "item_remove_sound.mp3",
+            "item_remove_sound"
+          ],
+          "src": [
+            "common/sounds/item_remove_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/love_bgm.mp3",
+            "common/sounds/love_bgm",
+            "love_bgm.mp3",
+            "love_bgm"
+          ],
+          "src": [
+            "common/sounds/love_bgm.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/pop.mp3",
+            "common/sounds/pop",
+            "pop.mp3",
+            "pop"
+          ],
+          "src": [
+            "common/sounds/pop.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/quest_complete_sound.mp3",
+            "common/sounds/quest_complete_sound",
+            "quest_complete_sound.mp3",
+            "quest_complete_sound"
+          ],
+          "src": [
+            "common/sounds/quest_complete_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/sounds/quest_sound.mp3",
+            "common/sounds/quest_sound",
+            "quest_sound.mp3",
+            "quest_sound"
+          ],
+          "src": [
+            "common/sounds/quest_sound.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "common/ui_window_bg.png",
+            "common/ui_window_bg",
+            "ui_window_bg.png",
+            "ui_window_bg"
+          ],
+          "src": [
+            "common/ui_window_bg@0.5x.webp",
+            "common/ui_window_bg@0.5x.png",
+            "common/ui_window_bg.webp",
+            "common/ui_window_bg.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "epilogue",
+      "assets": [
+        {
+          "alias": [
+            "epilogue/atlas"
+          ],
+          "src": [
+            "epilogue/atlas@0.5x.webp.json",
+            "epilogue/atlas@0.5x.png.json",
+            "epilogue/atlas.webp.json",
+            "epilogue/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "epilogue/sounds/credits_bgm.mp3",
+            "epilogue/sounds/credits_bgm",
+            "credits_bgm.mp3",
+            "credits_bgm"
+          ],
+          "src": [
+            "epilogue/sounds/credits_bgm.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "items",
+      "assets": [
+        {
+          "alias": [
+            "items/atlas"
+          ],
+          "src": [
+            "items/atlas@0.5x.webp.json",
+            "items/atlas@0.5x.png.json",
+            "items/atlas.webp.json",
+            "items/atlas.png.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "loading",
+      "assets": [
+        {
+          "alias": [
+            "loading/fonts/Overwatch.ttf",
+            "loading/fonts/Overwatch"
+          ],
+          "src": [
+            "loading/fonts/Overwatch.ttf"
+          ]
+        },
+        {
+          "alias": [
+            "loading/logo_tile.png",
+            "loading/logo_tile",
+            "logo_tile.png",
+            "logo_tile"
+          ],
+          "src": [
+            "loading/logo_tile@0.5x.webp",
+            "loading/logo_tile@0.5x.png",
+            "loading/logo_tile.webp",
+            "loading/logo_tile.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/bar",
+      "assets": [
+        {
+          "alias": [
+            "locations/bar/atlas"
+          ],
+          "src": [
+            "locations/bar/atlas@0.5x.webp.json",
+            "locations/bar/atlas@0.5x.png.json",
+            "locations/bar/atlas.webp.json",
+            "locations/bar/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/loc_bar.jpg",
+            "locations/bar/loc_bar",
+            "loc_bar.jpg",
+            "loc_bar"
+          ],
+          "src": [
+            "locations/bar/loc_bar@0.5x.jpg",
+            "locations/bar/loc_bar.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/sounds/bar_bgm.mp3",
+            "locations/bar/sounds/bar_bgm",
+            "bar_bgm.mp3",
+            "bar_bgm"
+          ],
+          "src": [
+            "locations/bar/sounds/bar_bgm.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/sounds/bar_bgm_old.mp3",
+            "locations/bar/sounds/bar_bgm_old",
+            "bar_bgm_old.mp3",
+            "bar_bgm_old"
+          ],
+          "src": [
+            "locations/bar/sounds/bar_bgm_old.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/sounds/mccree_interact_0.mp3",
+            "locations/bar/sounds/mccree_interact_0",
+            "mccree_interact_0.mp3",
+            "mccree_interact_0"
+          ],
+          "src": [
+            "locations/bar/sounds/mccree_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/sounds/mccree_interact_1.mp3",
+            "locations/bar/sounds/mccree_interact_1",
+            "mccree_interact_1.mp3",
+            "mccree_interact_1"
+          ],
+          "src": [
+            "locations/bar/sounds/mccree_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/bar/sounds/mccree_interact_2.mp3",
+            "locations/bar/sounds/mccree_interact_2",
+            "mccree_interact_2.mp3",
+            "mccree_interact_2"
+          ],
+          "src": [
+            "locations/bar/sounds/mccree_interact_2.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/cabinet-entrance",
+      "assets": [
+        {
+          "alias": [
+            "locations/cabinet-entrance/atlas"
+          ],
+          "src": [
+            "locations/cabinet-entrance/atlas@0.5x.webp.json",
+            "locations/cabinet-entrance/atlas@0.5x.png.json",
+            "locations/cabinet-entrance/atlas.webp.json",
+            "locations/cabinet-entrance/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/loc_med_entry.jpg",
+            "locations/cabinet-entrance/loc_med_entry",
+            "loc_med_entry.jpg",
+            "loc_med_entry"
+          ],
+          "src": [
+            "locations/cabinet-entrance/loc_med_entry@0.5x.jpg",
+            "locations/cabinet-entrance/loc_med_entry.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/sounds/torb_interact_0.mp3",
+            "locations/cabinet-entrance/sounds/torb_interact_0",
+            "torb_interact_0.mp3",
+            "torb_interact_0"
+          ],
+          "src": [
+            "locations/cabinet-entrance/sounds/torb_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/sounds/torb_interact_1.mp3",
+            "locations/cabinet-entrance/sounds/torb_interact_1",
+            "torb_interact_1.mp3",
+            "torb_interact_1"
+          ],
+          "src": [
+            "locations/cabinet-entrance/sounds/torb_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/sounds/torb_interact_2.mp3",
+            "locations/cabinet-entrance/sounds/torb_interact_2",
+            "torb_interact_2.mp3",
+            "torb_interact_2"
+          ],
+          "src": [
+            "locations/cabinet-entrance/sounds/torb_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/sounds/torb_interact_3.mp3",
+            "locations/cabinet-entrance/sounds/torb_interact_3",
+            "torb_interact_3.mp3",
+            "torb_interact_3"
+          ],
+          "src": [
+            "locations/cabinet-entrance/sounds/torb_interact_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/sounds/torb_interact_4.mp3",
+            "locations/cabinet-entrance/sounds/torb_interact_4",
+            "torb_interact_4.mp3",
+            "torb_interact_4"
+          ],
+          "src": [
+            "locations/cabinet-entrance/sounds/torb_interact_4.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet-entrance/torb.jpg",
+            "locations/cabinet-entrance/torb",
+            "torb.jpg",
+            "torb"
+          ],
+          "src": [
+            "locations/cabinet-entrance/torb@0.5x.jpg",
+            "locations/cabinet-entrance/torb.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/cabinet",
+      "assets": [
+        {
+          "alias": [
+            "locations/cabinet/atlas"
+          ],
+          "src": [
+            "locations/cabinet/atlas@0.5x.webp.json",
+            "locations/cabinet/atlas@0.5x.png.json",
+            "locations/cabinet/atlas.webp.json",
+            "locations/cabinet/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/loc_med.jpg",
+            "locations/cabinet/loc_med",
+            "loc_med.jpg",
+            "loc_med"
+          ],
+          "src": [
+            "locations/cabinet/loc_med@0.5x.jpg",
+            "locations/cabinet/loc_med.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/sounds/mercy_interact_0.mp3",
+            "locations/cabinet/sounds/mercy_interact_0",
+            "mercy_interact_0.mp3",
+            "mercy_interact_0"
+          ],
+          "src": [
+            "locations/cabinet/sounds/mercy_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/sounds/mercy_interact_1.mp3",
+            "locations/cabinet/sounds/mercy_interact_1",
+            "mercy_interact_1.mp3",
+            "mercy_interact_1"
+          ],
+          "src": [
+            "locations/cabinet/sounds/mercy_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/sounds/mercy_interact_2.mp3",
+            "locations/cabinet/sounds/mercy_interact_2",
+            "mercy_interact_2.mp3",
+            "mercy_interact_2"
+          ],
+          "src": [
+            "locations/cabinet/sounds/mercy_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/sounds/mercy_interact_3.mp3",
+            "locations/cabinet/sounds/mercy_interact_3",
+            "mercy_interact_3.mp3",
+            "mercy_interact_3"
+          ],
+          "src": [
+            "locations/cabinet/sounds/mercy_interact_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/cabinet/sounds/mercy_interact_first.mp3",
+            "locations/cabinet/sounds/mercy_interact_first",
+            "mercy_interact_first.mp3",
+            "mercy_interact_first"
+          ],
+          "src": [
+            "locations/cabinet/sounds/mercy_interact_first.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/dungeon-entrance",
+      "assets": [
+        {
+          "alias": [
+            "locations/dungeon-entrance/atlas"
+          ],
+          "src": [
+            "locations/dungeon-entrance/atlas@0.5x.webp.json",
+            "locations/dungeon-entrance/atlas@0.5x.png.json",
+            "locations/dungeon-entrance/atlas.webp.json",
+            "locations/dungeon-entrance/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon-entrance/loc_dungeon_door_closed.jpg",
+            "locations/dungeon-entrance/loc_dungeon_door_closed",
+            "loc_dungeon_door_closed.jpg",
+            "loc_dungeon_door_closed"
+          ],
+          "src": [
+            "locations/dungeon-entrance/loc_dungeon_door_closed@0.5x.jpg",
+            "locations/dungeon-entrance/loc_dungeon_door_closed.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/dungeon",
+      "assets": [
+        {
+          "alias": [
+            "locations/dungeon/atlas"
+          ],
+          "src": [
+            "locations/dungeon/atlas@0.5x.webp.json",
+            "locations/dungeon/atlas@0.5x.png.json",
+            "locations/dungeon/atlas.webp.json",
+            "locations/dungeon/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/loc_dungeon.jpg",
+            "locations/dungeon/loc_dungeon",
+            "loc_dungeon.jpg",
+            "loc_dungeon"
+          ],
+          "src": [
+            "locations/dungeon/loc_dungeon@0.5x.jpg",
+            "locations/dungeon/loc_dungeon.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/sounds/widow_interact_0.mp3",
+            "locations/dungeon/sounds/widow_interact_0",
+            "widow_interact_0.mp3",
+            "widow_interact_0"
+          ],
+          "src": [
+            "locations/dungeon/sounds/widow_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/sounds/widow_interact_1.mp3",
+            "locations/dungeon/sounds/widow_interact_1",
+            "widow_interact_1.mp3",
+            "widow_interact_1"
+          ],
+          "src": [
+            "locations/dungeon/sounds/widow_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/sounds/widow_interact_2.mp3",
+            "locations/dungeon/sounds/widow_interact_2",
+            "widow_interact_2.mp3",
+            "widow_interact_2"
+          ],
+          "src": [
+            "locations/dungeon/sounds/widow_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/sounds/widow_interact_3.mp3",
+            "locations/dungeon/sounds/widow_interact_3",
+            "widow_interact_3.mp3",
+            "widow_interact_3"
+          ],
+          "src": [
+            "locations/dungeon/sounds/widow_interact_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/dungeon/sounds/widow_interact_first.mp3",
+            "locations/dungeon/sounds/widow_interact_first",
+            "widow_interact_first.mp3",
+            "widow_interact_first"
+          ],
+          "src": [
+            "locations/dungeon/sounds/widow_interact_first.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/entrance",
+      "assets": [
+        {
+          "alias": [
+            "locations/entrance/atlas"
+          ],
+          "src": [
+            "locations/entrance/atlas@0.5x.webp.json",
+            "locations/entrance/atlas@0.5x.png.json",
+            "locations/entrance/atlas.webp.json",
+            "locations/entrance/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/loc_entry.jpg",
+            "locations/entrance/loc_entry",
+            "loc_entry.jpg",
+            "loc_entry"
+          ],
+          "src": [
+            "locations/entrance/loc_entry@0.5x.jpg",
+            "locations/entrance/loc_entry.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/soldier_scene.jpg",
+            "locations/entrance/soldier_scene",
+            "soldier_scene.jpg",
+            "soldier_scene"
+          ],
+          "src": [
+            "locations/entrance/soldier_scene@0.5x.jpg",
+            "locations/entrance/soldier_scene.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/sounds/soldier_interact_0.mp3",
+            "locations/entrance/sounds/soldier_interact_0",
+            "soldier_interact_0.mp3",
+            "soldier_interact_0"
+          ],
+          "src": [
+            "locations/entrance/sounds/soldier_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/sounds/soldier_interact_1.mp3",
+            "locations/entrance/sounds/soldier_interact_1",
+            "soldier_interact_1.mp3",
+            "soldier_interact_1"
+          ],
+          "src": [
+            "locations/entrance/sounds/soldier_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/sounds/soldier_interact_2.mp3",
+            "locations/entrance/sounds/soldier_interact_2",
+            "soldier_interact_2.mp3",
+            "soldier_interact_2"
+          ],
+          "src": [
+            "locations/entrance/sounds/soldier_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/entrance/sounds/soldier_interact_first.mp3",
+            "locations/entrance/sounds/soldier_interact_first",
+            "soldier_interact_first.mp3",
+            "soldier_interact_first"
+          ],
+          "src": [
+            "locations/entrance/sounds/soldier_interact_first.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/hall",
+      "assets": [
+        {
+          "alias": [
+            "locations/hall/atlas"
+          ],
+          "src": [
+            "locations/hall/atlas@0.5x.webp.json",
+            "locations/hall/atlas@0.5x.png.json",
+            "locations/hall/atlas.webp.json",
+            "locations/hall/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/loc_hall.jpg",
+            "locations/hall/loc_hall",
+            "loc_hall.jpg",
+            "loc_hall"
+          ],
+          "src": [
+            "locations/hall/loc_hall@0.5x.jpg",
+            "locations/hall/loc_hall.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/sounds/tracer_interact_0.mp3",
+            "locations/hall/sounds/tracer_interact_0",
+            "tracer_interact_0.mp3",
+            "tracer_interact_0"
+          ],
+          "src": [
+            "locations/hall/sounds/tracer_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/sounds/tracer_interact_1.mp3",
+            "locations/hall/sounds/tracer_interact_1",
+            "tracer_interact_1.mp3",
+            "tracer_interact_1"
+          ],
+          "src": [
+            "locations/hall/sounds/tracer_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/sounds/tracer_interact_2.mp3",
+            "locations/hall/sounds/tracer_interact_2",
+            "tracer_interact_2.mp3",
+            "tracer_interact_2"
+          ],
+          "src": [
+            "locations/hall/sounds/tracer_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/sounds/tracer_interact_3.mp3",
+            "locations/hall/sounds/tracer_interact_3",
+            "tracer_interact_3.mp3",
+            "tracer_interact_3"
+          ],
+          "src": [
+            "locations/hall/sounds/tracer_interact_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/hall/sounds/tracer_interact_4.mp3",
+            "locations/hall/sounds/tracer_interact_4",
+            "tracer_interact_4.mp3",
+            "tracer_interact_4"
+          ],
+          "src": [
+            "locations/hall/sounds/tracer_interact_4.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/recreation",
+      "assets": [
+        {
+          "alias": [
+            "locations/recreation/atlas"
+          ],
+          "src": [
+            "locations/recreation/atlas@0.5x.webp.json",
+            "locations/recreation/atlas@0.5x.png.json",
+            "locations/recreation/atlas.webp.json",
+            "locations/recreation/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/recreation/loc_relax.jpg",
+            "locations/recreation/loc_relax",
+            "loc_relax.jpg",
+            "loc_relax"
+          ],
+          "src": [
+            "locations/recreation/loc_relax@0.5x.jpg",
+            "locations/recreation/loc_relax.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/recreation/sounds/dva_interact_0.mp3",
+            "locations/recreation/sounds/dva_interact_0",
+            "dva_interact_0.mp3",
+            "dva_interact_0"
+          ],
+          "src": [
+            "locations/recreation/sounds/dva_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/recreation/sounds/dva_interact_1.mp3",
+            "locations/recreation/sounds/dva_interact_1",
+            "dva_interact_1.mp3",
+            "dva_interact_1"
+          ],
+          "src": [
+            "locations/recreation/sounds/dva_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/recreation/sounds/dva_interact_2.mp3",
+            "locations/recreation/sounds/dva_interact_2",
+            "dva_interact_2.mp3",
+            "dva_interact_2"
+          ],
+          "src": [
+            "locations/recreation/sounds/dva_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/recreation/sounds/dva_interact_3.mp3",
+            "locations/recreation/sounds/dva_interact_3",
+            "dva_interact_3.mp3",
+            "dva_interact_3"
+          ],
+          "src": [
+            "locations/recreation/sounds/dva_interact_3.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "locations/winston",
+      "assets": [
+        {
+          "alias": [
+            "locations/winston/atlas"
+          ],
+          "src": [
+            "locations/winston/atlas@0.5x.webp.json",
+            "locations/winston/atlas@0.5x.png.json",
+            "locations/winston/atlas.webp.json",
+            "locations/winston/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/loc_winston.jpg",
+            "locations/winston/loc_winston",
+            "loc_winston.jpg",
+            "loc_winston"
+          ],
+          "src": [
+            "locations/winston/loc_winston@0.5x.jpg",
+            "locations/winston/loc_winston.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_bgm.mp3",
+            "locations/winston/sounds/winston_bgm",
+            "winston_bgm.mp3",
+            "winston_bgm"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_bgm.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_interact_0.mp3",
+            "locations/winston/sounds/winston_interact_0",
+            "winston_interact_0.mp3",
+            "winston_interact_0"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_interact_0.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_interact_1.mp3",
+            "locations/winston/sounds/winston_interact_1",
+            "winston_interact_1.mp3",
+            "winston_interact_1"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_interact_1.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_interact_2.mp3",
+            "locations/winston/sounds/winston_interact_2",
+            "winston_interact_2.mp3",
+            "winston_interact_2"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_interact_2.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_interact_3.mp3",
+            "locations/winston/sounds/winston_interact_3",
+            "winston_interact_3.mp3",
+            "winston_interact_3"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_interact_3.mp3"
+          ]
+        },
+        {
+          "alias": [
+            "locations/winston/sounds/winston_interact_first.mp3",
+            "locations/winston/sounds/winston_interact_first",
+            "winston_interact_first.mp3",
+            "winston_interact_first"
+          ],
+          "src": [
+            "locations/winston/sounds/winston_interact_first.mp3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "assets": [
+        {
+          "alias": [
+            "menu/atlas"
+          ],
+          "src": [
+            "menu/atlas@0.5x.webp.json",
+            "menu/atlas@0.5x.png.json",
+            "menu/atlas.webp.json",
+            "menu/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "menu/main_menu_bg.jpg",
+            "menu/main_menu_bg",
+            "main_menu_bg.jpg",
+            "main_menu_bg"
+          ],
+          "src": [
+            "menu/main_menu_bg@0.5x.jpg",
+            "menu/main_menu_bg.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "prologue",
+      "assets": [
+        {
+          "alias": [
+            "prologue/atlas"
+          ],
+          "src": [
+            "prologue/atlas@0.5x.webp.json",
+            "prologue/atlas@0.5x.png.json",
+            "prologue/atlas.webp.json",
+            "prologue/atlas.png.json"
+          ]
+        },
+        {
+          "alias": [
+            "prologue/prologue.jpg",
+            "prologue/prologue",
+            "prologue.jpg",
+            "prologue"
+          ],
+          "src": [
+            "prologue/prologue@0.5x.jpg",
+            "prologue/prologue.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "prologue/vignette.png",
+            "prologue/vignette",
+            "vignette.png",
+            "vignette"
+          ],
+          "src": [
+            "prologue/vignette@0.5x.webp",
+            "prologue/vignette@0.5x.png",
+            "prologue/vignette.webp",
+            "prologue/vignette.png"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visor/dva",
+      "assets": [
+        {
+          "alias": [
+            "visor/dva/atlas"
+          ],
+          "src": [
+            "visor/dva/atlas@0.5x.webp.json",
+            "visor/dva/atlas@0.5x.png.json",
+            "visor/dva/atlas.webp.json",
+            "visor/dva/atlas.png.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visor/mercy",
+      "assets": [
+        {
+          "alias": [
+            "visor/mercy/atlas"
+          ],
+          "src": [
+            "visor/mercy/atlas@0.5x.webp.json",
+            "visor/mercy/atlas@0.5x.png.json",
+            "visor/mercy/atlas.webp.json",
+            "visor/mercy/atlas.png.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visor/tracer",
+      "assets": [
+        {
+          "alias": [
+            "visor/tracer/atlas"
+          ],
+          "src": [
+            "visor/tracer/atlas@0.5x.webp.json",
+            "visor/tracer/atlas@0.5x.png.json",
+            "visor/tracer/atlas.webp.json",
+            "visor/tracer/atlas.png.json"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visor/widow",
+      "assets": [
+        {
+          "alias": [
+            "visor/widow/atlas"
+          ],
+          "src": [
+            "visor/widow/atlas@0.5x.webp.json",
+            "visor/widow/atlas@0.5x.png.json",
+            "visor/widow/atlas.webp.json",
+            "visor/widow/atlas.png.json"
+          ]
+        }
+      ]
+    }
+  ]
+}
