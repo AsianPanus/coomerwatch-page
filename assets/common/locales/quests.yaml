@@ -1,0 +1,104 @@
+tr_quest_soldier_title:
+  ru: Знакомьтесь, Солдат
+  en: Meet the Soldier
+tr_quest_soldier_objective_0:
+  ru: Солдату нужно принести выпивку… Может, пропустив стаканчик, он позволит побыть здесь подольше?
+  en: The Soldier wants a drink… Maybe if I bring him one, he’ll let me stick around a bit longer.
+tr_quest_soldier_objective_1:
+  ru: Это ненасытное еблище никак не напьется… Бывает ли рюмка последней у алкаша? Философский вопрос
+  en: This guy just won’t get drunk… Does an alcoholic ever have a “last drink”? A real philosophical question.
+
+tr_quest_mccree_title:
+  ru: Парфюмер
+  en: The Perfumer
+tr_quest_mccree_objective_0:
+  ru: Раздобыть свежее тряпье из под лоно женщины для бармена (0/3)
+  en: Get some freshly worn female underwear for the bartender (0/3)
+tr_quest_mccree_objective_1:
+  ru: Раздобыть свежее тряпье из под лоно женщины для бармена (1/3)
+  en: Get some freshly worn female underwear for the bartender (1/3)
+tr_quest_mccree_objective_2:
+  ru: Раздобыть свежее тряпье из под лоно женщины для бармена (2/3)
+  en: Get some freshly worn female underwear for the bartender (2/3)
+tr_quest_mccree_objective_3:
+  ru: Мешки для пизды собраны, пора отнести их заядлому нюхачу на разливе и получить награду
+  en: All the goods are collected. Time to hand them over to the bar’s resident pervert and get paid.
+
+tr_quest_torbjorn_title:
+  ru: Загадочная эпидемия ротоебства
+  en: The Mysterious Oral Epidemic
+tr_quest_torbjorn_objective_0:
+  ru: Гном очень беспокоится за ротовые сношения местного врача… Стоит ее проведать
+  en: The dwarf is oddly worried about the local doctor’s “oral activities”… I should check on her.
+tr_quest_torbjorn_objective_1:
+  ru: Гном окончательно ебанулся… И это неудивительно, ведь он - ебнутый! Нужно что-то предпринять
+  en: The dwarf has completely lost it… Not that anyone’s surprised. I need to do something before this gets worse.
+tr_quest_torbjorn_objective_2:
+  ru: Неловко вышло с турелью, но, что поделать… Такова цена свободы… Надо бы сообщить гному
+  en: The turret incident was… unfortunate. But that’s the price of freedom. I should tell the dwarf what happened.
+
+tr_quest_mercy_title:
+  ru: Врачебная тайна
+  en: Doctor–Patient Confidentiality
+tr_quest_mercy_objective_0:
+  ru: Врач никому не сосала… Даже мне… Исчерпывающее доказательство невиновности… Пора унять бунтаря
+  en: The doctor hasn’t blown anyone. Not even me. Solid proof of innocence. Time to calm the rebel down.
+tr_quest_mercy_objective_1:
+  ru: Баскетболист упорно отказывается хлебать снотворное… Что же делать? Должен быть другой способ…
+  en: The basketball guy refuses to take the sleeping pills. Figures. There has to be another way.
+tr_quest_mercy_objective_2:
+  ru: Гном съебался в страхе, дверь открыта, пора обрадовать доктора
+  en: The dwarf ran off scared shitless. The door’s open — time to bring the good news to the doctor.
+
+tr_quest_winston_title:
+  ru: О чем молчат стены
+  en: The Wall’s Secret
+tr_quest_winston_objective_0:
+  ru: Обезьяне нужно доказать существование пизды… Но как? ВОТ БЫ ГДЕ-ТО ДОСТАТЬ ЦИФРОВОЙ ОГОЛИТЕЛЬ ПИСЕК…
+  en: The monkey needs proof that pussy actually exists. The question is how… If only there were some kind of digital x-ray for underwear…
+tr_quest_winston_objective_1:
+  ru: КАКОЕ СОВПАДЕНИЕ, что я нашел этот визор с функцией просмотра голых баб… Отнесу-ка я его макаке…
+  en: Funny coincidence — I found a visor that can see through clothes. Might as well show it to the monkey.
+tr_quest_winston_objective_2:
+  ru: Придется самому оголять и снимать пизденки… Не скажу, что я против…
+  en: Looks like I’ll have to do the stripping and photographing myself. Not exactly a problem.
+
+tr_quest_tracer_title:
+  ru: Приступы адекватности
+  en: Moments of Clarity
+tr_quest_tracer_objective_0:
+  ru: Может она поест, дурь выйдет из башки и мы нормально поговорим? Нужно забрать у обезьяны персики…
+  en: Maybe if she eats something, she’ll calm down and we can talk like adults. I need to get those peaches from the monkey.
+tr_quest_tracer_objective_1:
+  ru: Последовать совету стеноеба и по особому подкатить к лесбиянке? Бред… Хотя… Подобное лечат подобным…
+  en: Follow the wall guy’s advice and hit on the lesbian in a special way? Sounds stupid… then again, maybe stupid works.
+
+tr_quest_dva_title:
+  ru: Переиграть и уничтожить
+  en: Outplay and Destroy
+tr_quest_dva_objective_0:
+  ru: Надо бы раздобыть грязи на эту восточную бабу… Поговорю с местными
+  en: I should dig up some dirt on that eastern girl. Time to talk to the locals.
+tr_quest_dva_objective_1:
+  ru: С такой информацией я точно не проиграю, пора доставать туз с рукава
+  en: With info like this, I can’t lose. Time to play my ace.
+
+tr_quest_widow_title:
+  ru: Подземелья и драконы
+  en: Dungeons and Dragons
+tr_quest_widow_objective_0:
+  ru: Как бы это не было абсурдно, но с этой стрелкой я могу попасть в подвал… Попытка не пытка
+  en: As absurd as it sounds, this arrow might actually get me into the basement. Worth a shot.
+tr_quest_widow_objective_1:
+  ru: Дверь открыта, пора наведаться в подвал. Интересно, что же меня там ждет?
+  en: The door’s open. Time to check out the basement. Curious what’s waiting down there.
+
+tr_quest_wall_title:
+  ru: Чего хотят стены? (хуй)
+  en: What Do the Walls Want? (Dick)
+tr_quest_wall_objective_0:
+  ru: Меня внезапно стали посещать навязчивые мысли о стенах... нужно обсудить это с закоренелым стеноебом
+  en: I’ve started having some very strange thoughts about walls… I should talk to the local wall expert about this.
+tr_quest_wall_objective_1:
+  ru: Похотливый павиан ушел, теперь можно потолковать со стеной
+  en: The horny baboon is gone. Now I can finally talk to the wall in peace.

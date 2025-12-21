@@ -1,0 +1,59 @@
+tr_new_game:
+  en: NEW GAME
+  ru: НОВАЯ ИГРА
+
+tr_save:
+  en: SAVE GAME
+  ru: СОХРАНИТЬ
+
+tr_new_save:
+  en: NEW SAVE
+  ru: НОВОЕ СОХРАНЕНИЕ
+
+tr_save_slot:
+  en: SAVE
+  ru: СОХРАНЕНИЕ
+
+tr_inventory:
+  en: Inventory
+  ru: Инвентарь
+
+tr_quests:
+  en: Quests
+  ru: Задания
+
+tr_quest_new:
+  en: NEW QUEST
+  ru: НАЧАТ НОВЫЙ КВЕСТ
+
+tr_quest_update:
+  en: QUEST UPDATED
+  ru: КВЕСТ ОБНОВЛЕН
+
+tr_quest_complete:
+  en: QUEST COMPLETED
+  ru: КВЕСТ ВЫПОЛНЕН
+
+tr_inventory_inspect:
+  en: Tap to inspect
+  ru: Нажмите для просмотра
+
+tr_item_add:
+  en: NEW ITEM
+  ru: ДОБАВЛЕН НОВЫЙ ПРЕДМЕТ
+
+tr_item_remove:
+  en: ITEM REMOVED
+  ru: ПРЕДМЕТ ПОТЕРЯН
+
+tr_load:
+  en: LOAD GAME
+  ru: ЗАГРУЗИТЬ
+
+tr_language:
+  en: 'LANGUAGE: EN'
+  ru: 'ЯЗЫК: РУ'
+
+tr_copyright:
+  en: This game is made available for non-profit and non-commercial purposes only and utilises copyrighted materials under the fair use provisions of copyright law.
+  ru: Эта игра предоставляется исключительно для некоммерческих целей и использует материалы, защищенные авторским правом, в соответствии с положениями закона об авторском праве о добросовестном использовании.

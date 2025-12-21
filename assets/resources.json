@@ -2467,6 +2467,39 @@
         },
         {
           "alias": [
+            "common/locales/inventory.yaml",
+            "common/locales/inventory",
+            "inventory.yaml",
+            "inventory"
+          ],
+          "src": [
+            "common/locales/inventory.yaml"
+          ]
+        },
+        {
+          "alias": [
+            "common/locales/quests.yaml",
+            "common/locales/quests",
+            "quests.yaml",
+            "quests"
+          ],
+          "src": [
+            "common/locales/quests.yaml"
+          ]
+        },
+        {
+          "alias": [
+            "common/locales/ui.yaml",
+            "common/locales/ui",
+            "ui.yaml",
+            "ui"
+          ],
+          "src": [
+            "common/locales/ui.yaml"
+          ]
+        },
+        {
+          "alias": [
             "common/sounds/background_music.mp3",
             "common/sounds/background_music",
             "background_music.mp3",
@@ -3584,6 +3617,17 @@
           "src": [
             "prologue/prologue@0.5x.jpg",
             "prologue/prologue.jpg"
+          ]
+        },
+        {
+          "alias": [
+            "prologue/sounds/bg_sounds.mp3",
+            "prologue/sounds/bg_sounds",
+            "bg_sounds.mp3",
+            "bg_sounds"
+          ],
+          "src": [
+            "prologue/sounds/bg_sounds.mp3"
           ]
         },
         {
