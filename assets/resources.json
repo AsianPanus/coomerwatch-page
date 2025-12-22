@@ -2813,6 +2813,17 @@
           "src": [
             "epilogue/sounds/credits_bgm.mp3"
           ]
+        },
+        {
+          "alias": [
+            "epilogue/sounds/epilogue_bgm.mp3",
+            "epilogue/sounds/epilogue_bgm",
+            "epilogue_bgm.mp3",
+            "epilogue_bgm"
+          ],
+          "src": [
+            "epilogue/sounds/epilogue_bgm.mp3"
+          ]
         }
       ]
     },
