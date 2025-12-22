@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "id": "breadfrog_coomerwatch",
+    "author": "AsianPanus",
+    "name": "Breadfrog Coomerverse: Coomerwatch",
+    "short_name": "Coomerwatch",
+    "category": ["games"],
+    "icons": [
+        {
+            "src": "icon.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#090E37",
+    "theme_color": "#090E37",
+    "orientation": "portrait"
+}
